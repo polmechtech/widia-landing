@@ -29,7 +29,7 @@ export default function Panel(){
     }catch{setMsg("Sprawdź adres produktu lub spróbuj ponownie.");}
   }
   return <main className="mx-auto min-h-screen max-w-3xl bg-white p-6 text-zinc-950">
-    <h1 className="text-3xl font-bold">Moderacja opinii</h1>
+    <a className="mb-5 inline-block rounded-lg bg-emerald-800 px-5 py-3 font-semibold text-white" href="/admin/zamowienia">Zamówienia i klienci →</a><h1 className="text-3xl font-bold">Moderacja opinii</h1>
     <p className="my-4">Sprawdź produkt i treść. Publikuj również krytyczne opinie. Odrzucaj spam, dane kontaktowe i wpisy niezwiązane z produktem.</p>
     <form onSubmit={e=>{e.preventDefault();run("list")}}>
       <input type="password" ref={pass} required placeholder="Klucz administratora WIDIA.TECH" className="w-full rounded border p-3"/>
