@@ -91,7 +91,7 @@ export default function Orders(){
           }else if(data.more)offset+=40;else break;
         }catch{
           if(seq!==run.current)return;
-          setWarnings(w=>[...w,sites[store]+" · "+(archive?"Nie udało się odczytać całego archiwum e-mail.":"Baza zamówień niedostępna.")]);break;
+          setWarnings(w=>[...w,sites[store]+" · "+(archive?"Archiwum e-mail niedostępne lub niepełne. Sprawdź dostęp do odczytu w Resend.":"Baza zamówień niedostępna.")]);break;
         }
       }
       if(seq!==run.current)return;

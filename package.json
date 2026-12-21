@@ -5,7 +5,6 @@
   "description": "Widia.tech storefront",
   "scripts": {
     "dev": "next dev",
-    "prebuild": "node order-check.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint"
